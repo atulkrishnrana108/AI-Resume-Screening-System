@@ -1,0 +1,2 @@
+I began by loading structured resume data and 
+unstructured job description text as part of an NLP pipeline.

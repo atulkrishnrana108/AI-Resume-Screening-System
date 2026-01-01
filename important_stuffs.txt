@@ -1,0 +1,4 @@
+📦 What is requirements.txt?
+
+It lists all Python libraries your Resume Screening project needs.
+Anyone (teacher / recruiter / cloud) can run your project using this file.

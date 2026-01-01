@@ -1,0 +1,8 @@
+I deployed the resume screening system using Streamlit to provide
+ real-time resume-job matching with explainable keyword-based insights.
+
+ ---------------------------------------------------------------------------
+
+
+ “The system uses TF-IDF vectorization and cosine similarity to measure
+  resume-job matching, and it highlights the most influential keywords for transparency.

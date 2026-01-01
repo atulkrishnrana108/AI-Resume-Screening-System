@@ -1,0 +1,2 @@
+I used TF-IDF to convert resume and job description text 
+into numerical vectors, enabling similarity-based matching.

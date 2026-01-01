@@ -1,0 +1,2 @@
+“I performed text preprocessing to normalize resume data by 
+removing noise and ensuring consistency before feature extraction.”

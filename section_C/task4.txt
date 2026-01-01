@@ -1,0 +1,2 @@
+I used cosine similarity on TF-IDF vectors to score 
+and rank resumes based on their relevance to the job description.
